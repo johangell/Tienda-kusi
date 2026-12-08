@@ -151,33 +151,33 @@
   },
   {
     "id": 11,
-    "nombre": "Artículo Navidad 1",
+    "nombre": "Corona Navideña Azul",
     "categoria": "Navidad",
-    "descripcion": "",
-    "precio": 0,
-    "descuento": 0,
+    "descripcion": "Corona navideña para colgarla en tu puerta",
+    "precio": 38.00,
+    "descuento": 8,
     "dimensiones": {
-      "alto": "0",
-      "ancho": "0",
-      "profundidad": "0"
+      "alto": "30",
+      "ancho": "30",
+      "profundidad": "15"
     },
-    "imagen": "",
-    "stock": 0
+    "imagen": "img/corona-azul.jpeg",
+    "stock": 3
   },
   {
     "id": 12,
-    "nombre": "Artículo Navidad 2",
+    "nombre": "Corona Navideña Rosa",
     "categoria": "Navidad",
-    "descripcion": "",
-    "precio": 0,
-    "descuento": 0,
+    "descripcion": "Corona navideña para colgarla en tu puerta",
+    "precio": 38,
+    "descuento": 8,
     "dimensiones": {
-      "alto": "0",
-      "ancho": "0",
-      "profundidad": "0"
+      "alto": "30",
+      "ancho": "30",
+      "profundidad": "15"
     },
-    "imagen": "",
-    "stock": 0
+    "imagen": "img/corona-rosa.jpeg",
+    "stock": 3
   },
   {
     "id": 13,
